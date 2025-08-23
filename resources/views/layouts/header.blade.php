@@ -20,7 +20,7 @@
                 </a>
             </li>
             <li>
-                <a href="#" class="flex items-center gap-x-2 text-gray-700 hover:text-blue-600 font-semibold">
+                <a href="{{ route('taskList') }}" class="flex items-center gap-x-2 text-gray-700 hover:text-blue-600 font-semibold">
                     <!-- List Icon -->
                     <svg class="h-5 w-5 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none"
                         viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
