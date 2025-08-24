@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
-        <title>{{ config('app.name', 'Task Management System') }}</title>
+        <title>{{ config('app.name', 'To Do Management System') }}</title>
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
@@ -19,7 +19,7 @@
             <div>
                 <a href="/">
                     <span class="text-3xl font-extrabold bg-gradient-to-r from-blue-700 via-indigo-500 to-purple-600 text-transparent bg-clip-text drop-shadow-lg tracking-tight font-figtree">
-                        Task Management System
+                        To Do Management System
                     </span>
                 </a>
             </div>

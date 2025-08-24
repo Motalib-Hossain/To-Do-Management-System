@@ -1,6 +1,6 @@
 <footer class="bg-white border-t border-gray-200">
     <div class="mx-auto max-w-7xl px-6 py-6 flex flex-col items-center">
-        {{-- <span class="text-xl font-bold text-blue-700 mb-2">Task Management System</span> --}}
+        {{-- <span class="text-xl font-bold text-blue-700 mb-2">To Do Management System</span> --}}
         <nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm mb-4">
             <a href="#" class="text-gray-600 hover:text-blue-600 transition">About</a>
             <a href="#" class="text-gray-600 hover:text-blue-600 transition">Blog</a>
@@ -19,6 +19,6 @@
                 </svg>
             </a>
         </div>
-        <p class="text-sm text-gray-500">&copy; 2024 Task Management System. Stay organized, stay productive.</p>
+        <p class="text-sm text-gray-500">&copy; 2024 To Do Management System. Stay organized, stay productive.</p>
     </div>
 </footer>
