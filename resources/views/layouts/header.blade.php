@@ -3,7 +3,7 @@
 <div class="relative w-1/5 min-h-screen flex flex-col gap-y-5 overflow-y-auto border-r border-gray-200 bg-white px-6">
     <a href="{{ route('dashboard') }}" class="relative flex pt-6 h-16 shrink-0 items-center">
         <!-- Project Name as Title -->
-        <span class="text-2xl font-bold text-blue-700">To Do Management System</span>
+        <span class="text-2xl font-bold text-blue-700">Task Management System</span>
     </a>
     <nav class="relative flex flex-1 flex-col">
         <ul class="space-y-4 mt-8">
