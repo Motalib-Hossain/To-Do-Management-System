@@ -22,17 +22,22 @@
     @vite(['resources/css/app.css', 'resources/css/dataTables.min.css', 'resources/js/app.js', 'resources/js/custom.js'])
 </head>
 
-<body class="font-sans antialiased">
-    <div class="">
-        @include('layouts.header')
+<body class="min-h-screen flex flex-col">
+    {{-- Header --}}
+    @include('layouts.header')
 
-        <main class="lg:pl-72 pt-16 pb-10">
-            <div class="container mx-auto py-6">
-                {{ $slot ?? '' }}
-                @yield('content')
-            </div>
-        </main>
-    </div>
+    {{-- Main Content --}}
+    <main class="flex-1 lg:pl-72 mx-6">
+        <div class="container mx-auto py-6">
+            {{ $slot ?? '' }}
+            @yield('content')
+        </div>
+    </main>
+
+    {{-- Footer --}}
+    <footer class="lg:pl-72 bg-white border-t border-gray-200 text-center">
+        @include('layouts.footer')
+    </footer>
 </body>
 
 </html>

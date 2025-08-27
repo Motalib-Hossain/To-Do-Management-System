@@ -253,9 +253,8 @@
 </div>
 
 <div class="lg:pl-72">
-    <div class="sticky top-0 z-40 w-full lg:mx-auto float-end lg:pr-8">
-        <div
-            class="flex h-16 items-center gap-x-4 border-b border-gray-200 bg-white px-4 shadow-xs sm:gap-x-6 sm:px-6 lg:ps-4 lg:pe-0  lg:shadow-none dark:border-white/10 dark:bg-gray-900 dark:shadow-none">
+    <div class="sticky top-0 w-full lg:mx-auto float-end">
+        <div class="flex h-16 items-center gap-x-4 border-b border-gray-200 bg-white px-4 shadow-xs sm:gap-x-6 sm:px-6 lg:ps-4 lg:pe-0  lg:shadow-none dark:border-white/10 dark:bg-gray-900 dark:shadow-none">
             <button type="button" command="show-modal" commandfor="sidebar"
                 class="-m-2.5 p-2.5 text-gray-700 hover:text-gray-900 lg:hidden dark:text-gray-400 dark:hover:text-white">
                 <span class="sr-only">Open sidebar</span>
@@ -280,7 +279,7 @@
                             clip-rule="evenodd" fill-rule="evenodd" />
                     </svg>
                 </form>
-                <div class="flex items-center gap-x-4 lg:gap-x-6">
+                <div class="flex items-center gap-x-4 lg:gap-x-6 lg:pr-8">
                     <button type="button"
                         class="-m-2.5 p-2.5 text-gray-400 hover:text-gray-500 dark:hover:text-white">
                         <span class="sr-only">View notifications</span>
