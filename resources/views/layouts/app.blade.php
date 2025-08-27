@@ -12,8 +12,10 @@
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
 
-    <!-- jQuery & DataTables JS -->
+
+    <!-- jQuery & DataTables -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css">
     <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
 
     <!-- Scripts -->
@@ -21,21 +23,6 @@
 </head>
 
 <body class="font-sans antialiased">
-    {{-- <div class="bg-gray-100 dark:bg-gray-900">
-        <div class="flex flex-row">
-            @include('layouts.header')
-            <div class="flex-1 flex flex-col">
-                @include('layouts.topHeader')
-                <!-- Page Content -->
-                <main>
-                    {{ $slot ?? '' }}
-                    @yield('content')
-                </main>
-            </div>
-        </div>
-    </div> --}}
-
-
     <div class="">
         @include('layouts.header')
 

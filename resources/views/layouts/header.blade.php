@@ -21,10 +21,9 @@
                 <div
                     class="relative flex grow flex-col gap-y-5 overflow-y-auto bg-white px-6 pb-4 dark:bg-gray-900 dark:ring dark:ring-white/10 dark:before:pointer-events-none dark:before:absolute dark:before:inset-0 dark:before:bg-black/10">
                     <div class="relative flex h-16 shrink-0 items-center">
-                        <a href="{{ route('dashboard') }}"
-                            class="relative flex pt-4 h-16 shrink-0 items-center w-full justify-center">
+                        <a href="{{ route('dashboard') }}">
                             <span
-                                class="font-bold text-blue-700 text-base lg:text-2xl whitespace-normal break-words text-center leading-tight">
+                                class="text-xl font-extrabold bg-gradient-to-r from-blue-700 via-indigo-500 to-purple-600 text-transparent bg-clip-text drop-shadow-lg tracking-tight font-figtree">
                                 To Do Management System
                             </span>
                         </a>
@@ -135,10 +134,9 @@
     <div
         class="flex grow flex-col gap-y-5 overflow-y-auto border-r border-gray-200 bg-white px-6 pb-4 dark:border-white/10 dark:bg-black/10">
         <div class="relative flex h-16 shrink-0 items-center">
-            <a href="{{ route('dashboard') }}"
-                class="relative flex pt-4 h-16 shrink-0 items-center w-full justify-center">
+            <a href="{{ route('dashboard') }}">
                 <span
-                    class="font-bold text-blue-700 text-base lg:text-2xl whitespace-normal break-words text-center leading-tight">
+                    class="text-xl font-extrabold bg-gradient-to-r from-blue-700 via-indigo-500 to-purple-600 text-transparent bg-clip-text drop-shadow-lg tracking-tight font-figtree">
                     To Do Management System
                 </span>
             </a>
